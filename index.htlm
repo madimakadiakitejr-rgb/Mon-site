@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon serveur Roblox</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #1e1e2f, #2e2e50);
+      color: white;
+    }
+    header {
+      padding: 30px;
+      background: #111122;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    main {
+      padding: 50px 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 15px 25px;
+      font-size: 20px;
+      color: white;
+      background: #ff4747;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: 0.3s;
+      margin-top: 20px;
+    }
+    .btn:hover {
+      background: #ff7070;
+      transform: scale(1.05);
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      background: #111122;
+      font-size: 0.9em;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bienvenue sur mon serveur privé Roblox 🎮</h1>
+  </header>
+  <main>
+    <p>Clique sur le bouton ci-dessous pour nous rejoindre :</p>
+    <a href="https://www.roblox.com/share?code=4ae898302480f744b63bad92f9fc30c7&type=Server" class="btn">🚀 Rejoindre le serveur</a>
+  </main>
+  <footer>
+    © 2025 – Mon serveur Roblox | Créé avec ❤️
+  </footer>
+</body>
+</html>
